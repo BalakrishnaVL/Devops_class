@@ -1,1 +1,2 @@
 Welcome to Devops class
+Def:A version control tool is a central/remote place where project-related files and directories are stored, allowing anyone who needs the source code to access it easily.
