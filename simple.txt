@@ -1,5 +1,2 @@
 Demo file is here
-
 This sample TXT file is provided by Sample-Files.com.
-
-Thank you!
