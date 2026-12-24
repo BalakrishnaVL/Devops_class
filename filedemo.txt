@@ -1,0 +1,2 @@
+Hello today's date dec 24th 
+learning git branch/ git log
