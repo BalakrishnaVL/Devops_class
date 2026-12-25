@@ -1,4 +1,3 @@
 Hello Welcome to Github classes 
 Date 22 DEC
-create github account and login github 
-create new file and go ec2 instance and lanch ssh-keygen and get pub.key
+create github account and login github

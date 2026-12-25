@@ -1,5 +1,6 @@
 Demo file is here
 
-This sample TXT file is provided by Sample-Files.com.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-Thank you!
+This sample TXT file is provided by Sample-Files.com. Visit us for more sample files and resources.
